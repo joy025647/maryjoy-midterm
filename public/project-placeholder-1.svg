@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1200" viewBox="0 0 1200 1200">
+  <rect width="1200" height="1200" fill="#f9f5ff" />
+  <rect x="100" y="100" width="1000" height="800" rx="24" fill="#e9d5ff" />
+  <text x="600" y="520" font-size="80" text-anchor="middle" fill="#7c3aed" font-family="Inter, sans-serif">Round Robin</text>
+  <text x="600" y="620" font-size="44" text-anchor="middle" fill="#6d28d9" font-family="Inter, sans-serif">Simulator</text>
+</svg>

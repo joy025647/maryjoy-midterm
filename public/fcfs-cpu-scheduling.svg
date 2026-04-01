@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f8fafc" />
+      <stop offset="100%" stop-color="#e0e7ff" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" rx="40" fill="url(#bg)" />
+  <rect x="50" y="70" width="1100" height="620" rx="28" fill="#ffffff" stroke="#c7d2fe" stroke-width="8" />
+  <text x="600" y="180" text-anchor="middle" font-size="64" font-family="Inter, Arial, sans-serif" fill="#5b21b6" font-weight="700">FCFS CPU Scheduling</text>
+  <text x="600" y="250" text-anchor="middle" font-size="32" font-family="Inter, Arial, sans-serif" fill="#1e3a8a">First-Come, First-Served simulation</text>
+  <rect x="140" y="320" width="900" height="140" rx="12" fill="#e0e7ff" />
+  <text x="700" y="400" font-size="28" font-family="Inter, Arial, sans-serif" fill="#1e3a8a">Process Queue: P1 (AT:0, BT:5), P2 (AT:1, BT:3), P3 (AT:2, BT:8)</text>
+  <rect x="140" y="520" width="900" height="140" rx="12" fill="#e0e7ff" />
+  <text x="640" y="600" font-size="28" font-family="Inter, Arial, sans-serif" fill="#1e3a8a">Gantt Chart and runtime controls</text>
+</svg>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1200" viewBox="0 0 1200 1200">
+  <rect width="1200" height="1200" fill="#eef2ff" />
+  <rect x="100" y="100" width="1000" height="800" rx="24" fill="#c7d2fe" />
+  <text x="600" y="520" font-size="80" text-anchor="middle" fill="#4338ca" font-family="Inter, sans-serif">Portfolio</text>
+  <text x="600" y="620" font-size="44" text-anchor="middle" fill="#3730a3" font-family="Inter, sans-serif">v2</text>
+</svg>
